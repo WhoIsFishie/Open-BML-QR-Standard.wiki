@@ -10,7 +10,9 @@ this means
 # Size Guidelines
 [Read First](https://en.wikipedia.org/wiki/QR_code#Storage)
 
-the goal is to keep the QR code under Version 10 so that the QR code is not too complex that it cant be printed in a reasonable size
+the goal is to keep the QR code under Version 10 so that the QR code is not too complex that it cant be printed in a reasonable size.
+
+**_the QR must not be higher then version 10 with 2 bml account numbers_**
 
 
 # Offline
