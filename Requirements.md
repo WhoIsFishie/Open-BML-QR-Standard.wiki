@@ -18,3 +18,10 @@ the goal is to keep the QR code under Version 10 so that the QR code is not too 
 # Offline
 the data must be readable offline. this is to prevent people from submitting designs which is just linkes that point to a json file. QR must be handled offline on the users device and the QR itself must hold all the data needed to make a payment.
 
+# Extra
+not necessary but would definitely make your design better
+## Flexibility
+extra attention will be given to designs that are flexible. designs such as Heavy Json and NText are examples of flexible designs where data can be moved around in any order as long as the design is followed. meanwhile CSV and RAW 1 are hardcoded designs with line number limitations. 
+
+## Scalability 
+finding a scalable solution would make the designs future proof. scalable designs such as Heavy Json, NText and CSV allows for multiple account details to be handled. INI and Json Lite are examples of non Scalable designs 
